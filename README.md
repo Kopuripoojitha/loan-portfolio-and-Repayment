@@ -28,7 +28,7 @@ Banks need to know which loans are at risk of default, how repayments are trendi
 
 ---
 
-## Architecture
+## architecture
 
 ### Pipeline Overview
 
@@ -38,7 +38,7 @@ Banks need to know which loans are at risk of default, how repayments are trendi
 
 Lakeflow SDP resolves the dependencies between tables automatically. Each source file flows through its own Bronze, Silver-validated and Silver valid/rejected tables before feeding the Gold layer.
 
-![Architecture](architecture.png)
+![architecture](architecture.png)
 
 | Layer | Tables | Purpose |
 |---|---|---|
